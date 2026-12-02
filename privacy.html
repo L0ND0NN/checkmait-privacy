@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · PocketDPE</title>
+<meta name="description" content="PocketDPE Privacy Policy">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #FFF8EE; color: #28201A; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.skip { position: absolute; left: 8px; top: -60px; background: #28201A; color: #FFFFFF; padding: 10px 14px; border-radius: 8px; z-index: 10; }
+.skip:focus { top: 8px; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 20px; }
+nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; }
+nav a[aria-current="page"] { font-weight: 700; text-decoration: none; color: #28201A; }
+main { padding-top: 12px; padding-bottom: 32px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 18px 0 12px; }
+h2 { font-size: 22px; line-height: 1.3; margin: 32px 0 8px; }
+h3 { font-size: 18px; line-height: 1.35; margin: 22px 0 6px; }
+p, li { max-width: 70ch; }
+li { margin: 6px 0; }
+a { color: #9E3A1E; text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: #6E2410; }
+a:focus-visible, .skip:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 2px; border-radius: 3px; }
+footer { border-top: 1px solid #E6D6C2; padding-top: 16px; padding-bottom: 40px; color: #5C4A3A; font-size: 15px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <nav aria-label="Legal documents">
+    <ul>
+      <li><a href="privacy.html" aria-current="page">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="refunds.html">Refund Policy</a></li>
+      <li><a href="cookies.html">Cookies &amp; Tracking</a></li>
+      <li><a href="acknowledgements.html">Acknowledgements</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="content" tabindex="-1">
+<h1 id="pocketdpe-privacy-policy">PocketDPE Privacy Policy</h1>
+<p><strong>Effective date: December 2, 2026.</strong> This version replaces the policy dated October 30, 2026.</p>
+<p>PocketDPE is an iPhone and iPad app for practicing the oral part of an FAA checkride with an AI examiner. It is made and run by London Moren, an individual developer (&quot;we&quot;, &quot;us&quot;). This policy explains what the app and its server collect, why, which companies receive it, how long it is kept, and how to delete it.</p>
+<h2 id="who-we-are">Who we are</h2>
+<ul>
+  <li><strong>Operator:</strong> London Moren, an individual developer. London Moren is the seller shown on the App Store.</li>
+  <li><strong>Contact:</strong> <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a></li>
+  <li><strong>Website:</strong> <a href="https://pocketdpe.org">pocketdpe.org</a></li>
+</ul>
+<h2 id="the-short-version">The short version</h2>
+<ul>
+  <li>We collect what the examiner needs to work: your account, your spoken answers (turned into text), and your practice history.</li>
+  <li>Your voice, the text of your answers, and any test-report photo you scan are sent to OpenAI to run the examiner. Nothing is sent until you have agreed to that in the app.</li>
+  <li>To catch grading mistakes, finished session transcripts are also checked by an automated reviewer, Anthropic's Claude, with your name, email address and phone number removed.</li>
+  <li>We do not sell your personal information, we do not show ads, and we do not track you across other companies' apps or websites.</li>
+  <li>You can delete your account and the data on our server from inside the app at any time.</li>
+</ul>
+<h2 id="1-what-we-collect-and-why">1. What we collect, and why</h2>
+<h3 id="your-account">Your account</h3>
+<p>When you create an account, our sign-in provider, Clerk, collects your email address and your password (or, with Sign in with Apple, the identifier Apple gives us and, if you choose to share it, your email address and name). We never see or store your password. We use your account to sign you in and to keep your practice history tied to you.</p>
+<h3 id="your-profile-and-onboarding-answers">Your profile and onboarding answers</h3>
+<p>During setup and in Settings you can tell us your first name, the rating you are working on, your aircraft and engine, your home airport, your goals, when your checkride is, why you fly, how ready you feel (a number from 0 to 100), and which subjects worry you. These are stored on your device.</p>
+<ul>
+  <li>When you start or resume a practice session, the app sends your profile to our server with the session request. The server keeps it in memory for the live session (never longer than 24 hours of inactivity) and does not use most of it today. Your home airport, aircraft and goals are also saved with that session in your practice history.</li>
+  <li>During setup, if you agree to AI processing, the app sends your first name, rating, checkride timing, readiness and chosen subjects to our server so each examiner can greet you in a short spoken introduction. Our server writes that introduction, checks your first name with OpenAI's moderation service, and has OpenAI's text-to-speech service read it aloud, so OpenAI receives your first name and the introduction's text. If you choose &quot;Not now&quot;, the examiners give a generic introduction and nothing about you is sent.</li>
+</ul>
+<h3 id="your-voice-and-your-answers">Your voice and your answers</h3>
+<p>During a practice session the app records your spoken answers through the microphone. Each recording is uploaded to our server, sent to OpenAI to be turned into text, and deleted from our server as soon as that is done. On iPhones with iOS 26 or later, the app may instead turn an answer into text on the iPhone itself, using Apple's on-device speech recognition, and send only that text; that answer's recording is then not uploaded. The text of your answers, the examiner's questions, your grades and your debrief make up the session transcript. The temporary recording files the app keeps on your device are deleted automatically within a day.</p>
+<h3 id="your-written-test-report-photo">Your written-test report photo</h3>
+<p>If you use the written-test scanner, the photo of your FAA Airman Knowledge Test Report is sent through our server to OpenAI to read the knowledge-area codes on it. The photo can show your name, your FAA Tracking Number and your score. It is deleted from our server as soon as the codes are read; only the list of codes is kept, on your device, and it is sent with your practice sessions to add questions in those areas.</p>
+<h3 id="your-practice-history-and-progress">Your practice history and progress</h3>
+<p>We store your session transcripts, grades, debriefs and study progress, and a list of which questions you have already been asked (so your next oral asks different ones). This powers your history, pause-and-resume, your Readiness Score, and getting your history back on a new device. Flashcard progress stays on your device.</p>
+<h3 id="feedback-you-send">Feedback you send</h3>
+<p>If you send feedback in the app, we store your message, the star rating if you gave one, your account ID, and a little context (your rating, examiner, the session result, the app version and the device platform).</p>
+<h3 id="purchases">Purchases</h3>
+<p>Subscriptions are sold by Apple through In-App Purchase, and Apple handles all payment; we never receive your card details. RevenueCat reads your subscription status from Apple on our behalf so the app knows what you have unlocked; it receives your purchase receipts, your account ID, and basic app and device information. If you answer the one-time “Where did you hear about PocketDPE?” question while usage analytics are allowed, RevenueCat also receives your answer (and the account name, if you type one), so we can see which places bring the pilots who subscribe. We do not currently sell PocketDPE anywhere except the App Store. Our server still contains a web checkout with Stripe from an earlier version; if you ever bought a subscription that way, Stripe processed the payment on its own pages and we received only a customer reference and the subscription's status.</p>
+<h3 id="usage-analytics-posthog">Usage analytics (PostHog)</h3>
+<p>To see which parts of the app are used and where people get stuck, the app can send usage events to PostHog: the app being opened; setup screens viewed and the choices you pick there (your rating, checkride timing, reason for flying, readiness number, the subjects you flag, and the aircraft you pick); which examiner you tried during setup; where you heard about PocketDPE, if you answer that question (and the account name, if you type one); paywall views, plan taps, trials and purchases; how you signed in, and signing out; practice sessions started (full oral or topic drill, and the rating); flashcard decks opened; and scanner use (how many codes were found). Each event carries the app version and build, the device platform and operating-system version, and a random ID for your device, which is replaced by your account ID once you sign in. PostHog receives your IP address with each request and may use it to estimate your country and city. Analytics never include your recordings, the text of your answers, your test-report photo, your name or your email address.</p>
+<p>If your device's region is in the European Economic Area, the United Kingdom or Switzerland, analytics stay off until you tap <strong>Allow</strong>. Everywhere else they are on by default. You can turn them off at any time in <strong>Settings › Legal &amp; privacy › Privacy choices</strong>.</p>
+<h3 id="paywall-tests-superwall">Paywall tests (Superwall)</h3>
+<p>To try out different designs of the subscription screen, the app can ask Superwall which design to show you. This happens only while usage analytics are allowed (the same choice as above); with analytics off you always see our standard screen, and from the next time you open the app nothing is sent to Superwall. Superwall receives: which subscription screen was shown and what you did there (closed it, started a trial, bought, restored), the products and prices on it, your subscription status, your device model, operating-system and app versions, language and region, a random ID, your account ID once you sign in, and your IP address with each request. Purchases still go through Apple and RevenueCat; Superwall never receives payment details, your recordings, your answers or your name and email address.</p>
+<h3 id="crash-reports-sentry">Crash reports (Sentry)</h3>
+<p>If the app crashes or hits an error, it sends a report to Sentry: what went wrong in the code, your device model, operating-system and app versions, a random installation ID, a short trail of recent app events (screens opened and the addresses of network requests, with anything after the &quot;?&quot; removed), and occasional performance timings. Crash reports never include your recordings, the text of your answers or your test-report photo. They are on by default because they are how we find and fix crashes; you can turn them off in <strong>Settings › Legal &amp; privacy › Privacy choices</strong>.</p>
+<h3 id="server-logs">Server logs</h3>
+<p>Our hosting provider, Railway, handles every request to our server, including your IP address, to deliver it and keep the service secure. Our own server logs record account IDs, session IDs, the examiner's lines, timings, grades and error messages so we can fix problems. They do not record the words you say (as of this version they record only how long an answer was).</p>
+<h3 id="permissions-on-your-device">Permissions on your device</h3>
+<ul>
+  <li><strong>Microphone:</strong> used only while you are in a practice session.</li>
+  <li><strong>Speech recognition:</strong> used only while you are in a practice session, to turn your spoken answers into text on your iPhone. It runs on the device.</li>
+  <li><strong>Camera and photos:</strong> used only when you choose to scan your test report.</li>
+  <li><strong>Notifications:</strong> used only for one reminder the day before a free trial ends. It is scheduled on your device; no push server is involved.</li>
+</ul>
+<h2 id="2-how-the-ai-examiner-uses-your-data">2. How the AI examiner uses your data</h2>
+<p>The examiner is powered by OpenAI. To run it, our server sends OpenAI: your recorded answers (to turn them into text), the text of the session (to grade your answers, write the examiner's replies, your debrief and Teach Me explanations), the examiner's lines (to turn them into speech), your test-report photo if you scan one (to read the codes), and during setup your first name and introduction (as described above). Under OpenAI's API terms, data sent through its API is not used to train OpenAI's models, and OpenAI may keep it for up to 30 days to detect abuse. We have no special retention arrangement with OpenAI.</p>
+<p>Before anything is sent to OpenAI, the app shows a disclosure that names OpenAI and explains what is sent, and you must agree. If you choose &quot;Not now&quot;, the AI features stay off and nothing is sent. You can withdraw your agreement at any time in <strong>Settings › Privacy › AI Services</strong>; the AI features then stop immediately.</p>
+<p>We, the developer, read individual session transcripts to find and fix grading mistakes and repeated questions. They are visible only to the developer, through a password-protected admin page.</p>
+<p>To help find those mistakes, our server also sends finished session transcripts to an automated reviewer, Anthropic's Claude: the text of the session, with the examiner's questions and their answer keys. Your name, email address and phone number are removed first, and your account ID is not sent. The review is used only by the developer to fix the app; it never changes your grades. Under Anthropic's commercial terms, this data is not used to train its models.</p>
+<h2 id="3-companies-that-receive-your-data">3. Companies that receive your data</h2>
+<p>These are the only companies that receive personal data from the app or our server, each only for the purpose shown. They act as our service providers.</p>
+<ul>
+  <li><strong>OpenAI</strong> (AI examiner, transcription, speech, moderation and scanning): your recordings (when they are uploaded), session text, test-report photo, and your first name during setup. <a href="https://openai.com/policies/privacy-policy">OpenAI privacy policy</a></li>
+  <li><strong>Clerk</strong> (sign-in and accounts): your email address, sign-in details, and the IP address and device information of your sign-ins. <a href="https://clerk.com/legal/privacy">Clerk privacy policy</a></li>
+  <li><strong>Apple</strong> (App Store purchases, Sign in with Apple): purchase and subscription records. <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a></li>
+  <li><strong>RevenueCat</strong> (subscription status): purchase receipts, your account ID and basic device information, plus where you heard about the app if you answer that question while analytics are allowed. <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a></li>
+  <li><strong>PostHog</strong> (usage analytics, only if allowed): the usage events described above and your IP address. <a href="https://posthog.com/privacy">PostHog privacy policy</a></li>
+  <li><strong>Sentry</strong> (crash reports, unless turned off): the crash details described above. <a href="https://sentry.io/privacy/">Sentry privacy policy</a></li>
+  <li><strong>Superwall</strong> (subscription-screen tests, only if usage analytics are allowed): the paywall details described above, your account ID and your IP address. <a href="https://superwall.com/privacy">Superwall privacy policy</a></li>
+  <li><strong>Railway</strong> (hosts our server and database in the United States): everything our server stores or processes. <a href="https://railway.com/legal/privacy">Railway privacy policy</a></li>
+  <li><strong>Stripe</strong> (only for anyone who bought through our old web checkout): payment and subscription details. <a href="https://stripe.com/privacy">Stripe privacy policy</a></li>
+  <li><strong>Anthropic</strong> (automated quality review of finished practice sessions): the session transcript text, with your name, email address and phone number removed and without your account ID. <a href="https://www.anthropic.com/legal/privacy">Anthropic privacy policy</a></li>
+</ul>
+<p>Charts, airport diagrams, regulations and weather in the app come from U.S. government sources (the FAA and the National Weather Service) through our server; no personal data is sent to them. Our website, pocketdpe.org, uses no cookies, analytics or advertising trackers; its host, Vercel, processes standard request information such as your IP address to deliver the site.</p>
+<h2 id="4-legal-bases-european-economic-area-and-united-kingdom">4. Legal bases (European Economic Area and United Kingdom)</h2>
+<ul>
+  <li><strong>To provide the service you asked for</strong> (your account, the examiner, your history, subscriptions): performance of our contract with you.</li>
+  <li><strong>To send your recordings, answers and test-report photo to OpenAI:</strong> performance of our contract, and your consent in the app, which you can withdraw at any time.</li>
+  <li><strong>Usage analytics and paywall tests:</strong> your consent, which you can withdraw at any time.</li>
+  <li><strong>Automated quality review of session transcripts (Anthropic):</strong> our legitimate interest in grading accurately and fixing mistakes in the app.</li>
+  <li><strong>Crash reports and security logs:</strong> our legitimate interest in keeping the app working and secure. You can object by turning crash reports off.</li>
+  <li><strong>Keeping records the law requires:</strong> legal obligation.</li>
+</ul>
+<h2 id="5-how-long-we-keep-your-data">5. How long we keep your data</h2>
+<ul>
+  <li><strong>Recordings on our server:</strong> deleted as soon as they are transcribed; any left behind by an error are deleted within 30 minutes.</li>
+  <li><strong>Recordings on your device:</strong> deleted automatically within a day.</li>
+  <li><strong>Test-report photos:</strong> deleted from our server as soon as the codes are read.</li>
+  <li><strong>Data sent to OpenAI:</strong> OpenAI may keep API data for up to 30 days to detect abuse and does not use it to train its models.</li>
+  <li><strong>Data sent to Anthropic:</strong> Anthropic deletes API data within 30 days (longer only if it is flagged for a usage-policy violation) and does not use it to train its models.</li>
+  <li><strong>Your spoken introduction during setup (it contains your first name):</strong> kept for an hour, then deleted from our server's temporary storage within about 90 minutes.</li>
+  <li><strong>Audio of the examiner's replies:</strong> the copy made for your session is deleted from our server within 90 minutes. So that the same line is not paid for twice, the examiner's lines are also kept in a voice cache on our server, filed by their words rather than by who heard them, until newer lines push them out. Some of those lines respond to what you said. The cache is not linked to your account, so deleting your account does not remove it. Your debrief is never cached.</li>
+  <li><strong>Live session state, including the profile sent with it:</strong> kept in server memory until the session has been inactive for 24 hours.</li>
+  <li><strong>Pause-and-resume copies of your sessions on our server:</strong> deleted automatically 90 days after the session was last active.</li>
+  <li><strong>Your practice history, progress, question history and feedback:</strong> kept while your account exists, and deleted when you delete your account.</li>
+  <li><strong>Database backups:</strong> one copy a day; only the three newest are kept, so deleted data leaves the backups within about three days.</li>
+  <li><strong>Server logs:</strong> kept for a limited period under our hosting provider's log-retention settings.</li>
+  <li><strong>Analytics, paywall tests and crash reports:</strong> kept by PostHog, Superwall and Sentry under their retention settings. Email us and we will ask them to delete yours.</li>
+  <li><strong>Data on your device:</strong> kept until you delete it (see below) or delete the app.</li>
+</ul>
+<h2 id="6-deleting-your-data">6. Deleting your data</h2>
+<ul>
+  <li><strong>In the app:</strong> <strong>Settings › Legal &amp; privacy › Delete my account and data</strong>, or the <strong>Delete Account</strong> button at the bottom of Settings. This permanently deletes your sign-in account at Clerk and, on our server, your practice history, progress, question history, feedback, promo-code history, your account record and the pause-and-resume copies of your sessions (copies made before September 6, 2026 were not labelled with an account, so those are removed by the 90-day rule instead). It does not cancel an App Store subscription; cancel that in <strong>Settings › [your name] › Subscriptions</strong> on your iPhone, or Apple will keep billing you.</li>
+  <li><strong>On this device only:</strong> <strong>Settings › Legal &amp; privacy › Erase data on this device</strong> removes everything the app stores on your phone (history, profile, answers, flashcard progress, settings, your AI-processing consent and cached recordings; your analytics and crash-report choices are kept so an opt-out stays off) and signs you out. Your account and the data on our server are not affected.</li>
+  <li><strong>By email:</strong> if you cannot use the app, email <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a> from the address on your account (or tell us which address you used). We will confirm it is your account and delete your data within 30 days. We will also ask PostHog, Superwall and Sentry to delete anything linked to you.</li>
+</ul>
+<p>Deleting your account does not delete purchase records that Apple and RevenueCat keep, or information we must keep by law.</p>
+<h2 id="7-your-rights">7. Your rights</h2>
+<p>Wherever you live, you can ask us for a copy of your personal data, ask us to correct it, ask us to delete it, and withdraw consent you have given (AI processing and analytics can both be switched off in the app). To make a request, email <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a>. We will answer within 30 days and will not treat you differently for using your rights.</p>
+<ul>
+  <li><strong>European Economic Area, United Kingdom and Switzerland:</strong> you also have the right to data portability, to restrict or object to our processing, and to complain to your local data-protection authority.</li>
+  <li><strong>California and other U.S. states with privacy laws:</strong> you have the right to know, delete and correct your personal information. We do not sell your personal information and we do not &quot;share&quot; it for cross-context behavioral advertising, so there is nothing to opt out of; we do not use sensitive personal information to infer characteristics about you.</li>
+</ul>
+<h2 id="8-children">8. Children</h2>
+<p>PocketDPE is not directed to children under 13, and we do not knowingly collect personal information from anyone under 13. If you believe a child under 13 has given us personal information, email <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a> and we will delete it. A parent or guardian can ask us to delete their child's data the same way.</p>
+<h2 id="9-international-transfers">9. International transfers</h2>
+<p>Our server, and the services listed in section 3, are in the United States. If you use the app from outside the United States, your data is transferred to and processed in the United States, where data-protection law may differ from yours. Where the law requires it, these transfers rely on our providers' standard contractual clauses or equivalent safeguards.</p>
+<h2 id="10-security">10. Security</h2>
+<p>Everything the app sends travels over encrypted connections (HTTPS). Requests that read or change your account's data need your sign-in token, the examiner's audio replies are served to your session at hard-to-guess addresses and that copy is deleted within 90 minutes, and admin access is protected by a secret key. Your consent choices and sign-in token are kept in the iOS Keychain. No system is perfectly secure, but we keep what we store to what the app needs.</p>
+<h2 id="11-advertising-and-tracking">11. Advertising and tracking</h2>
+<p>The app contains no advertising, uses no advertising identifier (IDFA), and does not track you across other companies' apps or websites, so it never asks for Apple's tracking permission.</p>
+<h2 id="12-changes-to-this-policy">12. Changes to this policy</h2>
+<p>When we change this policy we will update the effective date at the top and publish the new version in the app and on our website. If a change would use data you have already given us in a new way, we will ask for your consent first where the law requires it. The current version is always in the app: the Privacy Policy row under <strong>Settings › Privacy</strong>, next to <strong>Legal &amp; privacy</strong>.</p>
+<h2 id="13-contact">13. Contact</h2>
+<p>Questions about this policy or your data: <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a>. PocketDPE is operated by London Moren.</p>
+</main>
+<footer>
+  <p>PocketDPE is operated by London Moren. Contact: <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a> · <a href="https://pocketdpe.org">pocketdpe.org</a></p>
+</footer>
+</body>
+</html>

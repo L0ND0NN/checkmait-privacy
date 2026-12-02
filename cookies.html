@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cookies &amp; Tracking · PocketDPE</title>
+<meta name="description" content="PocketDPE Cookies &amp; Tracking">
+<style>
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #FFF8EE; color: #28201A; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+.skip { position: absolute; left: 8px; top: -60px; background: #28201A; color: #FFFFFF; padding: 10px 14px; border-radius: 8px; z-index: 10; }
+.skip:focus { top: 8px; }
+header, main, footer { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header { padding-top: 20px; }
+nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 15px; }
+nav a[aria-current="page"] { font-weight: 700; text-decoration: none; color: #28201A; }
+main { padding-top: 12px; padding-bottom: 32px; }
+h1 { font-size: 30px; line-height: 1.2; margin: 18px 0 12px; }
+h2 { font-size: 22px; line-height: 1.3; margin: 32px 0 8px; }
+h3 { font-size: 18px; line-height: 1.35; margin: 22px 0 6px; }
+p, li { max-width: 70ch; }
+li { margin: 6px 0; }
+a { color: #9E3A1E; text-decoration: underline; text-underline-offset: 2px; }
+a:hover { color: #6E2410; }
+a:focus-visible, .skip:focus-visible { outline: 3px solid #1D4ED8; outline-offset: 2px; border-radius: 3px; }
+footer { border-top: 1px solid #E6D6C2; padding-top: 16px; padding-bottom: 40px; color: #5C4A3A; font-size: 15px; }
+</style>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <nav aria-label="Legal documents">
+    <ul>
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="refunds.html">Refund Policy</a></li>
+      <li><a href="cookies.html" aria-current="page">Cookies &amp; Tracking</a></li>
+      <li><a href="acknowledgements.html">Acknowledgements</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="content" tabindex="-1">
+<h1 id="cookies-and-tracking-in-pocketdpe">Cookies and Tracking in PocketDPE</h1>
+<p><strong>Effective date: December 2, 2026.</strong></p>
+<p>PocketDPE is a native iPhone and iPad app, so it does not use browser cookies. This page explains what it does store on your device, the identifiers it uses, and how to switch off anything that is optional. For the full picture of what data we collect, see our <a href="privacy.html">Privacy Policy</a>.</p>
+<h2 id="what-the-app-stores-on-your-device">What the app stores on your device</h2>
+<p>These stay on your phone or iPad unless a section below says otherwise.</p>
+<ul>
+  <li><strong>Your settings and profile:</strong> your name, rating, aircraft, home airport, goals, input mode and examiner preference, and your answers from setup. Needed for the app to work.</li>
+  <li><strong>Your practice history:</strong> session transcripts, grades and debriefs, your written-test codes, flashcard and spaced-repetition progress, and a list of sessions you deleted (so they are not synced back). Needed for history, resume and progress. When you are signed in, your session history is also kept on our server (see the Privacy Policy).</li>
+  <li><strong>Subscription status:</strong> a cached copy of whether you have Pro, so the app works when you are offline, plus when the paywall and its one-time offer were last shown.</li>
+  <li><strong>Prompts already shown:</strong> when you were last asked for feedback or a review, and whether you have seen the disclaimer for the &quot;DPE from hell&quot; examiner.</li>
+  <li><strong>Temporary audio:</strong> each answer you record is saved as a temporary file while it is sent, and deleted automatically within a day. The examiners' spoken introductions from setup (which can include your first name) are downloaded so they play instantly, and are deleted automatically within a day.</li>
+  <li><strong>Analytics queue:</strong> if analytics are allowed, usage events wait here until they are sent, together with a random analytics ID.</li>
+</ul>
+<h2 id="what-is-kept-in-the-ios-keychain">What is kept in the iOS Keychain</h2>
+<ul>
+  <li><strong>Your sign-in session</strong> (from our sign-in provider, Clerk), so you stay signed in. Strictly necessary.</li>
+  <li><strong>Your AI-processing consent</strong> and whether its reminder has been shown. Strictly necessary: it records your choice.</li>
+  <li><strong>Your privacy choices</strong> for usage analytics and crash reports. Strictly necessary: it records your choice.</li>
+</ul>
+<p>Items in the Keychain can remain on your device after you delete the app. <strong>Erase data on this device</strong> (below) removes your sign-in session and your AI-processing consent; it keeps your privacy choices, so an analytics or crash-report opt-out stays switched off.</p>
+<h2 id="identifiers-and-tracking">Identifiers and tracking</h2>
+<ul>
+  <li><strong>Analytics ID (PostHog):</strong> a random ID created by the app, replaced by your account ID once you sign in. It is used only to count how the app is used. It is optional; see &quot;Your choices&quot;.</li>
+  <li><strong>Crash reporting (Sentry):</strong> a random installation ID attached to crash reports so repeated crashes on one device can be grouped. Optional; see &quot;Your choices&quot;.</li>
+  <li><strong>Paywall tests (Superwall):</strong> a random ID, replaced by your account ID once you sign in, so the same subscription-screen design is shown to you each time and its results can be counted. It follows the analytics choice: with analytics off, Superwall is never used. Optional; see &quot;Your choices&quot;.</li>
+  <li><strong>Account ID:</strong> the ID our sign-in provider gives your account, used to keep your history and subscription tied to you. Strictly necessary.</li>
+  <li><strong>No advertising identifiers.</strong> The app does not use Apple's advertising identifier (IDFA), contains no ads or ad networks, and does not track you across other companies' apps or websites.</li>
+</ul>
+<h2 id="your-choices">Your choices</h2>
+<p>Open <strong>Settings › Legal &amp; privacy › Privacy choices</strong>:</p>
+<ul>
+  <li><strong>Usage analytics</strong> — on or off. If your device's region is in the European Economic Area, the United Kingdom or Switzerland, analytics stay off until you allow them; elsewhere they are on until you turn them off. Turning them off stops sending immediately and deletes any events still waiting on your device. It also stops paywall tests at once (you see our standard subscription screen), and Superwall is not started at all from the next time you open the app.</li>
+  <li><strong>Crash reports</strong> — on or off. Turning them off stops reports immediately; turning them back on takes effect the next time you open the app.</li>
+</ul>
+<p><strong>AI processing</strong> (sending your voice and answers to OpenAI) has its own switch: <strong>Settings › Privacy › AI Services</strong>.</p>
+<p>To remove everything else the app stores on your device, use <strong>Settings › Legal &amp; privacy › Erase data on this device</strong>. It keeps your privacy choices and signs you out; your account and the data on our server are not affected.</p>
+<h2 id="web-pages">Web pages</h2>
+<ul>
+  <li>Our pages for this policy, the Privacy Policy, the Terms of Use, the Refund Policy and support, whether shown on pocketdpe.org, on our server or on GitHub Pages, set <strong>no cookies</strong> and load <strong>no analytics or tracking scripts</strong>.</li>
+  <li>Our website, pocketdpe.org, sets no cookies and uses no analytics or advertising trackers.</li>
+</ul>
+<p>Because none of our pages sets a non-essential cookie, there is no cookie banner to accept.</p>
+<h2 id="contact">Contact</h2>
+<p>Questions: <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a>. PocketDPE is operated by London Moren.</p>
+</main>
+<footer>
+  <p>PocketDPE is operated by London Moren. Contact: <a href="mailto:support@pocketdpe.org">support@pocketdpe.org</a> · <a href="https://pocketdpe.org">pocketdpe.org</a></p>
+</footer>
+</body>
+</html>
